@@ -1,0 +1,3 @@
+# Deploying a Bastion Server in a Public Subnet
+
+VPC allows users to create a private network within AWS, isolating and protecting resources. Within this VPC, a crucial security component is the bastion server. This server acts as a gateway, enabling secure access to resources in the private VPC environment from the internet. In this demonstration, we will deploy a bastion server in a public subnet.
